@@ -26,3 +26,5 @@
 - 앱은 예전 주소(`/book-tracker/calendar`) 링크도 받는다.
 - APK 버전은 **2.0.N, versionCode 100+N** (예전 저장소에서 1.0.19 까지 나갔으므로 늘 더 큰 번호여야 업데이트된다).
 - 알림 서버(`eventChanged`·`dailyReminders`)와 `rooms/…` 규칙은 `our-firebase` 에 있다.
+- 한국 공휴일은 `index.html` 의 `KR_HOLIDAYS` 표(2020~2035, 보기 전용). 임시공휴일이 새로 생기면
+  `pip install -U holidays && python3 tools/make_holidays.py` 로 다시 만든다(손으로 고치지 않는다).
